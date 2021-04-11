@@ -15,7 +15,20 @@ git remote add upstream <repo url>
 git pull upstream develop
 ```
 
-**Branch off of `develop` branch. Suggested branch name username-<task #>**
+**Push changes to origin**
+```
+git add -A (add to stage)
+git commit -m"<message> (Commit chang)
+git push -uv origin <branch name>
+```
+
+**Make Pull request**
+
+Go to gitHub Repo and make pull request to **upstream develop branch**
+<br><br><br>
+**Useful Git Resources**
+<br>
+**Branch off of `develop` branch**
 
 > New Branch
 ```
@@ -29,15 +42,4 @@ git checkout arayamajhi-1
 ```
 git merge --no-ff develop
 ```
-
-**Push changes to origin**
-```
-git add -A (add to stage)
-git commit -m"<message> (Commit chang)
-git push -uv origin <username>
-```
-
-**Make Pull request**
-
-Go to gitHub Repo and make pull request to **upstream develop branch**
 
