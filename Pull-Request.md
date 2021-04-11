@@ -30,7 +30,7 @@ Go to gitHub Repo and make pull request to **upstream develop branch**
 <br>
 **Branch off of `develop` branch**
 
-> New Branch
+> New Branch. Suggested branch name `username-<task #>`
 ```
 git checkout -b arayamajhi-1
 ```
